@@ -1,0 +1,16 @@
+# Local agent instructions
+AGENTS.override.md
+
+# Dependencies, build output and coverage
+node_modules/
+dist/
+coverage/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Local review artifacts
+review/
