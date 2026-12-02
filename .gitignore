@@ -1,6 +1,3 @@
-# Local agent instructions
-AGENTS.override.md
-
 # Dependencies, build output and coverage
 node_modules/
 dist/
