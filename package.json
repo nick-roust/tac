@@ -1,0 +1,40 @@
+{
+  "name": "@roust/tac",
+  "version": "0.0.1",
+  "description": "Time-limited API credentials, per-grant quotas and durable recovery for Node.js applications.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nick-roust/tac.git"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && npm run typecheck && node --test --test-isolation=none --test-concurrency=1 test/*.test.ts && npm run examples",
+    "examples": "tsc -p examples/tsconfig.json && node --test --test-isolation=none --test-concurrency=1 out/0*.js"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.2",
+    "typescript": "5.9.3"
+  }
+}
